@@ -28,7 +28,7 @@
     <text x="270" y="206"><tspan fill="#a78bfa" font-weight="700">Runtime</tspan><tspan fill="#e4e2ef">: Node.js</tspan></text>
     <text x="270" y="226"><tspan fill="#a78bfa" font-weight="700">Languages</tspan><tspan fill="#e4e2ef">: TypeScript, JavaScript</tspan></text>
     <text x="270" y="246"><tspan fill="#a78bfa" font-weight="700">Library</tspan><tspan fill="#e4e2ef">: discord.js</tspan></text>
-    <text x="270" y="266"><tspan fill="#a78bfa" font-weight="700">Audio</tspan><tspan fill="#e4e2ef">: Lavalink, Magmastream</tspan></text>
+    <text x="270" y="266"><tspan fill="#a78bfa" font-weight="700">Audio</tspan><tspan fill="#e4e2ef">: SonaLink, Magmastream</tspan></text>
     <text x="270" y="286"><tspan fill="#a78bfa" font-weight="700">Database</tspan><tspan fill="#e4e2ef">: MongoDB</tspan></text>
     <text x="270" y="306"><tspan fill="#a78bfa" font-weight="700">API</tspan><tspan fill="#e4e2ef">: Express</tspan></text>
     <text x="270" y="326"><tspan fill="#a78bfa" font-weight="700">Locale</tspan><tspan fill="#e4e2ef">: fr_FR, en_US</tspan></text>
